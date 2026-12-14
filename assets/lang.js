@@ -54,6 +54,6 @@
 (function () {
   if (!document.querySelector('img.preview')) return;
   var s = document.createElement('script');
-  s.src = document.currentScript ? document.currentScript.src.replace(/lang\.js(\?.*)?$/, 'guardar.js') : '../../assets/guardar.js';
+  s.src = document.currentScript ? document.currentScript.src.replace(/lang\.js(\?.*)?$/, 'guardar.js$1') : '../../assets/guardar.js';
   document.body.appendChild(s);
 })();
