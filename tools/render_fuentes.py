@@ -114,29 +114,29 @@ def build(folder, lang):
     return f'''<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><style>
 {FACES}
 *{{box-sizing:border-box;margin:0}}
-html,body{{width:1080px;background:#F4EAD9}}
-body{{font-family:'DM Sans',sans-serif;color:#3B2618;padding:72px 72px 0}}
-.eyebrow{{font-size:22px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:#5E6B4C}}
+html,body{{width:1080px;background:#1B1430}}
+body{{font-family:'DM Sans',sans-serif;color:#F5EBDD;padding:72px 72px 0}}
+.eyebrow{{font-size:22px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:#F3C45A}}
 h1{{font-family:'Fraunces',serif;font-weight:600;font-size:60px;line-height:1.05;margin-top:18px;letter-spacing:-.01em}}
-h1 em{{font-style:italic;font-weight:400;color:#A84E28}}
-.rev{{margin-top:16px;font-size:20px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#5E6B4C}}
+h1 em{{font-style:italic;font-weight:400;color:#F39A4E}}
+.rev{{margin-top:16px;font-size:20px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#F3C45A}}
 table{{width:100%;border-collapse:collapse;margin-top:36px}}
-th{{text-align:left;font-size:17px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#6E4A31;padding:0 12px 10px 0;border-bottom:2px solid #CF9E62}}
-td{{vertical-align:top;padding:16px 12px 16px 0;border-bottom:1px solid #E3D2B4;font-size:24px;line-height:1.25}}
-tr.sec td{{font-family:'Fraunces',serif;font-weight:600;font-size:28px;color:#A84E28;padding-top:30px;border-bottom:1.5px solid #CF9E62}}
+th{{text-align:left;font-size:17px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#D2BFCB;padding:0 12px 10px 0;border-bottom:2px solid #5E3F63}}
+td{{vertical-align:top;padding:16px 12px 16px 0;border-bottom:1px solid #33264F;font-size:24px;line-height:1.25}}
+tr.sec td{{font-family:'Fraunces',serif;font-weight:600;font-size:28px;color:#F39A4E;padding-top:30px;border-bottom:1.5px solid #5E3F63}}
 td b{{display:block}}
-.j{{display:block;font-size:19px;color:#6E4A31;margin-top:4px}}
+.j{{display:block;font-size:19px;color:#D2BFCB;margin-top:4px}}
 .chips{{width:250px}}
 .chip{{display:inline-block;font-size:15px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:3px 10px;border-radius:999px;border:2px solid currentColor;margin:0 6px 6px 0;white-space:nowrap}}
-.chip.rct{{color:#A84E28}}.chip.obs{{color:#5E6B4C}}.chip.db{{color:#6E4A31}}.chip.meta{{color:#3B2618}}
-.chip.rev{{color:#6E4A31;border-style:dashed}}.chip.lab{{color:#6E4A31;border-style:dotted}}
-td.doi{{width:330px;font-size:18px;color:#A84E28;overflow-wrap:anywhere}}
-.legend{{margin-top:40px;background:#EBDCC2;border-radius:20px;padding:26px 28px;display:flex;flex-direction:column;gap:14px}}
+.chip.rct{{color:#F39A4E}}.chip.obs{{color:#F3C45A}}.chip.db{{color:#D2BFCB}}.chip.meta{{color:#F5EBDD}}
+.chip.rev{{color:#D2BFCB;border-style:dashed}}.chip.lab{{color:#D2BFCB;border-style:dotted}}
+td.doi{{width:330px;font-size:18px;color:#F39A4E;overflow-wrap:anywhere}}
+.legend{{margin-top:40px;background:#2A1F44;border-radius:20px;padding:26px 28px;display:flex;flex-direction:column;gap:14px}}
 .legend h2{{font-family:'Fraunces',serif;font-weight:600;font-size:28px}}
 .legend p{{display:flex;gap:14px;align-items:baseline;font-size:21px;line-height:1.3}}
 .legend .chip{{flex:none;margin:0}}
-.foot{{margin-top:34px;padding:22px 0 60px;border-top:2px solid #CF9E62;font-size:20px;color:#6E4A31}}
-.foot b{{color:#3B2618}}
+.foot{{margin-top:34px;padding:22px 0 60px;border-top:2px solid #5E3F63;font-size:20px;color:#D2BFCB}}
+.foot b{{color:#F5EBDD}}
 </style></head><body>
 <p class="eyebrow">{BRAND[lang]}</p>
 <h1>{html.escape(title)}{'<br>' if title[-1:] in '?!' else COLON[lang]}<em>{h_src if title[-1:] in '?!' else h_src.lower()}</em></h1>
