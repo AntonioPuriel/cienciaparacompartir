@@ -17,6 +17,30 @@
   color-scheme: dark;
 }
 
+/* Modo claro «desierto de día»: arena, cielo azul, sol alto y saguaros verdes. Lo elige el botón sol/luna o, la primera vez, el sistema. */
+:root[data-theme="light"] {
+  --bg: #FBF3E6;
+  --surface: #F3E3CC;
+  --fg: #2B1B33;
+  --muted: #5E4757;
+  --accent: #A3430F;
+  --sage: #8A5A00;
+  --sand: #D9BFA0;
+  --sky: linear-gradient(180deg, #6FB3E0 0%, #9FCDEA 40%, #D4E7EE 70%, #F7E2BE 100%);
+  --dune1: #E2A56A; --dune2: #CC8550; --dune3: var(--bg);
+  --sun: #FFE08A;
+  --cactus: #3F6B3A;
+  color-scheme: light;
+}
+[data-theme="light"] .sun { bottom: 58px; box-shadow: 0 0 48px 18px rgba(255, 240, 180, .7); }
+
+.theme { flex: none; display: inline-grid; place-items: center; width: 42px; height: 42px; padding: 0; color: var(--muted); background: none; border: 1.5px solid var(--sand); border-radius: 999px; cursor: pointer; }
+.theme:hover { color: var(--fg); }
+.theme svg { width: 20px; height: 20px; }
+.theme .moon, [data-theme="light"] .theme .sun-i { display: none; }
+[data-theme="light"] .theme .moon { display: block; }
+.top-right { display: inline-flex; align-items: center; gap: 10px; }
+
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 17px; line-height: 1.55; }
