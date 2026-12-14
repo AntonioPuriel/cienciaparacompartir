@@ -1,21 +1,21 @@
-/* Ciencia para compartir: shared styles. Desert palette, one reading column, dunes as the header horizon. */
+/* Ciencia para compartir: shared styles. Sunset desert palette, one reading column, red rock as the header horizon. */
+/* Paleta «desierto al atardecer», la misma de las stories: noche morada, roca roja, sol dorado y saguaros a contraluz. */
 :root {
-  --bg: #F4EAD9;
-  --surface: #EBDCC2;
-  --fg: #3B2618;
-  --muted: #6E4A31;
-  --accent: #A84E28;
-  --sage: #5E6B4C;
-  --sand: #CF9E62;
-  --dune1: #E6CFA6; --dune2: #CF9E62; --dune3: #B5643A;
-  --sun: #D9803F;
+  --bg: #1B1430;
+  --surface: #2A1F44;
+  --fg: #F5EBDD;
+  --muted: #D2BFCB;
+  --accent: #F39A4E;
+  --sage: #F3C45A;
+  --sand: #5E3F63;
+  --sky: linear-gradient(180deg, #1A1438 0%, #3A1E52 34%, #7A2D5A 58%, #C84A45 78%, #F08A3E 92%, #FFC266 100%);
+  --dune1: #8E3326; --dune2: #6A2220; --dune3: var(--bg);
+  --sun: #FFC266;
+  --cactus: #2B1220;
   --display: 'Fraunces', Georgia, 'Times New Roman', serif;
   --body: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
-  color-scheme: light;
+  color-scheme: dark;
 }
-@media (prefers-color-scheme: dark) { :root {
-  --bg: #1F1610; --surface: #2B2017; --fg: #F1E4CC; --muted: #CDB596; --accent: #E59766; --sage: #A9B98F; --sand: #8C6740;
-  --dune1: #3A2A1C; --dune2: #4E3522; --dune3: #6B3F24; --sun: #E9D9B0; color-scheme: dark } }
 
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
@@ -26,12 +26,12 @@ a:hover { color: var(--fg); }
 a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 [data-lang="es"] .en, [data-lang="es"] .fr, [data-lang="en"] .es, [data-lang="en"] .fr, [data-lang="fr"] .es, [data-lang="fr"] .en { display: none !important; }
 
-.horizon { position: relative; height: 150px; overflow: hidden; }
+.horizon { position: relative; height: 150px; overflow: hidden; background: var(--sky); }
 .horizon > svg:not(.cactus) { position: absolute; left: 0; bottom: 0; width: 100%; height: 120px; display: block; }
-.cactus { position: absolute; color: var(--sage); }
+.cactus { position: absolute; z-index: 1; color: var(--cactus); }
 .cactus.c1 { left: 9%; bottom: 62px; width: 46px; height: 78px; }
 .cactus.c2 { left: 38%; bottom: 66px; width: 28px; height: 46px; }
-.sun { position: absolute; right: 12%; bottom: 46px; width: 84px; height: 84px; border-radius: 50%; background: var(--sun); }
+.sun { position: absolute; right: 12%; bottom: 38px; width: 84px; height: 84px; border-radius: 50%; background: var(--sun); box-shadow: 0 0 48px 14px rgba(255, 194, 102, .45); }
 
 .wrap { max-width: 720px; margin: 0 auto; padding-inline: 20px; padding-block: 28px 64px; display: flex; flex-direction: column; gap: 40px; }
 
@@ -65,6 +65,7 @@ h1 em { font-weight: 400; color: var(--accent); }
 .chip.obs { color: var(--sage); }
 .chip.db { color: var(--muted); }
 .chip.meta { color: var(--fg); }
+.chip.obs, .st.ok { color: var(--sage); }
 .chip.rev { color: var(--muted); border-style: dashed; }
 .chip.lab { color: var(--muted); border-style: dotted; }
 section { display: flex; flex-direction: column; gap: 18px; }
