@@ -11,10 +11,11 @@
 ## Temas · Topics · Sujets
 
 <details open>
-<summary><b>Ciencia y salud</b> · Science and health · Science et santé — 11 temas · <a href="https://antoniopuriel.github.io/cienciaparacompartir/ciencia-salud/"><code>ciencia-salud/</code></a></summary>
+<summary><b>Ciencia y salud</b> · Science and health · Science et santé — 12 temas · <a href="https://antoniopuriel.github.io/cienciaparacompartir/ciencia-salud/"><code>ciencia-salud/</code></a></summary>
 
 | Fecha | Tema | Fuentes |
 |---|---|---|
+| 2026-12 | Radicales libres vs antioxidantes: ¿de qué lado estás? | [ES](https://antoniopuriel.github.io/cienciaparacompartir/ciencia-salud/radicales-antioxidantes/) · [EN](https://antoniopuriel.github.io/cienciaparacompartir/ciencia-salud/radicales-antioxidantes/#en) · [FR](https://antoniopuriel.github.io/cienciaparacompartir/ciencia-salud/radicales-antioxidantes/#fr) |
 | 2026-12 | Radicales libres: ¿son el enemigo? | [ES](https://antoniopuriel.github.io/cienciaparacompartir/ciencia-salud/estres-oxidativo/) · [EN](https://antoniopuriel.github.io/cienciaparacompartir/ciencia-salud/estres-oxidativo/#en) · [FR](https://antoniopuriel.github.io/cienciaparacompartir/ciencia-salud/estres-oxidativo/#fr) |
 | 2026-11 | Semillas: ¿alimento ancestral, antiinflamatorio o moda? | [ES](https://antoniopuriel.github.io/cienciaparacompartir/ciencia-salud/semillas/) · [EN](https://antoniopuriel.github.io/cienciaparacompartir/ciencia-salud/semillas/#en) · [FR](https://antoniopuriel.github.io/cienciaparacompartir/ciencia-salud/semillas/#fr) |
 | 2026-11 | Fritos e inflamación: ¿qué pasa cuando abusas? | [ES](https://antoniopuriel.github.io/cienciaparacompartir/ciencia-salud/fritos-inflamacion/) · [EN](https://antoniopuriel.github.io/cienciaparacompartir/ciencia-salud/fritos-inflamacion/#en) · [FR](https://antoniopuriel.github.io/cienciaparacompartir/ciencia-salud/fritos-inflamacion/#fr) |
