@@ -69,7 +69,6 @@ def row(where, what, status, links):
 OK = ('ok', t('Vigente', 'In force', 'En vigueur'))
 MX = t('México', 'Mexico', 'Mexique')
 EU = t('Unión Europea', 'European Union', 'Union européenne')
-# VERIFICAR (Antonio): fechas y enlaces de NOM-138, LFRA y CONAMA 420 antes del commit.
 reg_rows = [
     row(MX, t('NOM-138-SEMARNAT/SSA1-2012 (DOF, 10 de septiembre de 2013): límites máximos de hidrocarburos en suelo según su uso (agrícola, residencial o industrial) y cómo muestrear y remediar un suelo contaminado.',
               'NOM-138-SEMARNAT/SSA1-2012 (DOF, 10 September 2013): maximum limits for hydrocarbons in soil by land use (agricultural, residential or industrial) and how to sample and remediate contaminated soil.',
