@@ -60,7 +60,17 @@ def ref(cite, title, finding, chips, doi=None, url=None, label=None, old=False):
     </article>'''
 
 
-def page(*, title_tag, description, h1, lede, legend_html, sections, alt, footer):
+# Versión de assets/ (subirla en todas las páginas al cambiar style.css, lang.js o guardar.js) y modo claro/oscuro.
+ASSET_V = 2
+THEME = '<script>try{var t=localStorage.getItem("cpc-theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark");document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>'
+BACK = {
+    'salud': t('← Ciencia y salud', '← Science and health', '← Science et santé'),
+    'ambiente': t('← Ciencia y ambiente', '← Science and environment', '← Science et environnement'),
+    'tecnologia': t('← Ciencia y tecnología', '← Science and technology', '← Science et technologie'),
+}
+
+
+def page(*, title_tag, description, h1, lede, legend_html, sections, alt, footer, cat='salud'):
     html = f'''<!doctype html>
 <html lang="es" data-lang="es">
 <head>
@@ -70,7 +80,8 @@ def page(*, title_tag, description, h1, lede, legend_html, sections, alt, footer
 <meta name="description" content="{description}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=DM+Sans:wght@400;500;700&display=swap">
-<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="../../assets/style.css?v={ASSET_V}">
+{THEME}
 </head>
 <body>
 {HORIZON}
@@ -78,7 +89,7 @@ def page(*, title_tag, description, h1, lede, legend_html, sections, alt, footer
 <main class="wrap">
   <header>
     <div class="top">
-      <a class="eyebrow" href="../">{t('← Ciencia y salud', '← Science and health', '← Science et santé')}</a>
+      <a class="eyebrow" href="../">{BACK[cat]}</a>
       <div class="lang" role="group" aria-label="Idioma / Language / Langue">
         <button type="button" id="btn-es" data-set="es" aria-pressed="true">ES</button>
         <button type="button" id="btn-en" data-set="en" aria-pressed="false">EN</button>
@@ -102,7 +113,7 @@ def page(*, title_tag, description, h1, lede, legend_html, sections, alt, footer
     <p>Antonio Puriel Hernández · <a href="../../">{t('Ciencia para compartir', 'Science to share', 'La science à partager')}</a> · <a href="../">{t('Más temas', 'More topics', 'Plus de sujets')}</a></p>
   </footer>
 </main>
-<script src="../../assets/lang.js"></script>
+<script src="../../assets/lang.js?v={ASSET_V}"></script>
 </body>
 </html>
 '''

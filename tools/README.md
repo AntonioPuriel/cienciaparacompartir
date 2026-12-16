@@ -95,3 +95,31 @@ python render_fuentes.py --todos                     # todos
 
 - `render_fuentes.py`: lee la página de fuentes ya generada y crea `fuentes-es.png`, `fuentes-en.png` y `fuentes-fr.png` (1080 px de ancho, alto variable): referencias por sección con autor y año, revista, tipo de evidencia y DOI, más la leyenda de los tipos usados. Volver a ejecutarlo cada vez que cambie la página.
 - `assets/guardar.js` (lo carga `lang.js` en las páginas de tema): bajo el preview pone «Guardar story» y «Guardar fuentes», que guardan una sola imagen en el idioma elegido. En el iPhone abren el menú de compartir («Guardar imagen», Instagram); en la computadora la descargan.
+
+## Serie «Petróleo» · diseño «desierto al atardecer»
+
+Tres temas: ambiente (`ciencia-ambiente/petroleo-derrames`) → tecnología (`ciencia-tecnologia/bacterias-petroleo`) → salud (`ciencia-salud/petroleo-salud`).
+
+```bash
+# desde tools/ (en Windows, con PYTHONUTF8=1)
+python render_desierto.py ../ciencia-ambiente/petroleo-derrames story_petroleo_derrames
+python build_petroleo_derrames_page.py ../ciencia-ambiente/petroleo-derrames
+cd .. && python tools/add_serie_petroleo.py && cd tools   # después de regenerar cualquier página de la serie
+python render_fuentes.py ../ciencia-ambiente/petroleo-derrames
+
+# tema 2
+python render_desierto.py ../ciencia-tecnologia/bacterias-petroleo story_bacterias_petroleo
+python build_bacterias_petroleo_page.py ../ciencia-tecnologia/bacterias-petroleo
+cd .. && python tools/add_serie_petroleo.py && cd tools
+python render_fuentes.py ../ciencia-tecnologia/bacterias-petroleo
+
+# tema 3
+python render_desierto.py ../ciencia-salud/petroleo-salud story_petroleo_salud
+python build_petroleo_salud_page.py ../ciencia-salud/petroleo-salud
+cd .. && python tools/add_serie_petroleo.py && cd tools
+python render_fuentes.py ../ciencia-salud/petroleo-salud
+```
+
+- `add_serie_petroleo.py` pone el bloque solo en los temas que ya tienen `index.html`; los que faltan salen como «Próximamente». Al publicar cada tema, vuelve a ejecutarlo.
+- `healthkit.page()` acepta `cat='salud' | 'ambiente' | 'tecnologia'` (enlace de vuelta a la categoría) y escribe `?v=ASSET_V` y el script del modo claro. Al subir la versión de `assets/`, cambia también `ASSET_V`.
+- En ambiente, las etiquetas son «Medición» (`med`) y «Revisión» (`revamb`); en el tema 2, «Laboratorio» (`labx`), «Experimento» (`exp`) y «Revisión». En el tema 3 se usan las de salud más «Revisión de alcance» (`scop`). Se definen en cada generador.

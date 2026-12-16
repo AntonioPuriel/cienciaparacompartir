@@ -11,10 +11,11 @@
 ## Temas · Topics · Sujets
 
 <details open>
-<summary><b>Ciencia y salud</b> · Science and health · Science et santé — 12 temas · <a href="https://antoniopuriel.github.io/cienciaparacompartir/ciencia-salud/"><code>ciencia-salud/</code></a></summary>
+<summary><b>Ciencia y salud</b> · Science and health · Science et santé — 13 temas · <a href="https://antoniopuriel.github.io/cienciaparacompartir/ciencia-salud/"><code>ciencia-salud/</code></a></summary>
 
 | Fecha | Tema | Fuentes |
 |---|---|---|
+| 2026-12 | ¿Qué le hace el petróleo a quien lo limpia o vive cerca? | [ES](https://antoniopuriel.github.io/cienciaparacompartir/ciencia-salud/petroleo-salud/) · [EN](https://antoniopuriel.github.io/cienciaparacompartir/ciencia-salud/petroleo-salud/#en) · [FR](https://antoniopuriel.github.io/cienciaparacompartir/ciencia-salud/petroleo-salud/#fr) |
 | 2026-12 | Radicales libres vs antioxidantes: ¿de qué lado estás? | [ES](https://antoniopuriel.github.io/cienciaparacompartir/ciencia-salud/radicales-antioxidantes/) · [EN](https://antoniopuriel.github.io/cienciaparacompartir/ciencia-salud/radicales-antioxidantes/#en) · [FR](https://antoniopuriel.github.io/cienciaparacompartir/ciencia-salud/radicales-antioxidantes/#fr) |
 | 2026-12 | Radicales libres: ¿son el enemigo? | [ES](https://antoniopuriel.github.io/cienciaparacompartir/ciencia-salud/estres-oxidativo/) · [EN](https://antoniopuriel.github.io/cienciaparacompartir/ciencia-salud/estres-oxidativo/#en) · [FR](https://antoniopuriel.github.io/cienciaparacompartir/ciencia-salud/estres-oxidativo/#fr) |
 | 2026-11 | Semillas: ¿alimento ancestral, antiinflamatorio o moda? | [ES](https://antoniopuriel.github.io/cienciaparacompartir/ciencia-salud/semillas/) · [EN](https://antoniopuriel.github.io/cienciaparacompartir/ciencia-salud/semillas/#en) · [FR](https://antoniopuriel.github.io/cienciaparacompartir/ciencia-salud/semillas/#fr) |
@@ -31,10 +32,11 @@
 </details>
 
 <details>
-<summary><b>Ciencia y ambiente</b> · Science and environment · Science et environnement — 3 temas · <a href="https://antoniopuriel.github.io/cienciaparacompartir/ciencia-ambiente/"><code>ciencia-ambiente/</code></a></summary>
+<summary><b>Ciencia y ambiente</b> · Science and environment · Science et environnement — 4 temas · <a href="https://antoniopuriel.github.io/cienciaparacompartir/ciencia-ambiente/"><code>ciencia-ambiente/</code></a></summary>
 
 | Fecha | Tema | Fuentes |
 |---|---|---|
+| 2026-12 | Petróleo derramado: ¿a dónde va y cuánto tarda en irse? | [ES](https://antoniopuriel.github.io/cienciaparacompartir/ciencia-ambiente/petroleo-derrames/) · [EN](https://antoniopuriel.github.io/cienciaparacompartir/ciencia-ambiente/petroleo-derrames/#en) · [FR](https://antoniopuriel.github.io/cienciaparacompartir/ciencia-ambiente/petroleo-derrames/#fr) |
 | 2026-10 | Estrés hídrico: ¿nos estamos quedando sin agua? | [ES](https://antoniopuriel.github.io/cienciaparacompartir/ciencia-ambiente/estres-hidrico/) · [EN](https://antoniopuriel.github.io/cienciaparacompartir/ciencia-ambiente/estres-hidrico/#en) · [FR](https://antoniopuriel.github.io/cienciaparacompartir/ciencia-ambiente/estres-hidrico/#fr) |
 | 2026-10 | Sargazo: ¿llegó para quedarse? | [ES](https://antoniopuriel.github.io/cienciaparacompartir/ciencia-ambiente/sargazo/) · [EN](https://antoniopuriel.github.io/cienciaparacompartir/ciencia-ambiente/sargazo/#en) · [FR](https://antoniopuriel.github.io/cienciaparacompartir/ciencia-ambiente/sargazo/#fr) |
 | 2026-10 | Disruptores endocrinos: ¿ya están en el agua? | [ES](https://antoniopuriel.github.io/cienciaparacompartir/ciencia-ambiente/disruptores-agua/) · [EN](https://antoniopuriel.github.io/cienciaparacompartir/ciencia-ambiente/disruptores-agua/#en) · [FR](https://antoniopuriel.github.io/cienciaparacompartir/ciencia-ambiente/disruptores-agua/#fr) |
@@ -42,10 +44,11 @@
 </details>
 
 <details>
-<summary><b>Ciencia y tecnología</b> · Science and technology · Science et technologie — 3 temas · <a href="https://antoniopuriel.github.io/cienciaparacompartir/ciencia-tecnologia/"><code>ciencia-tecnologia/</code></a></summary>
+<summary><b>Ciencia y tecnología</b> · Science and technology · Science et technologie — 4 temas · <a href="https://antoniopuriel.github.io/cienciaparacompartir/ciencia-tecnologia/"><code>ciencia-tecnologia/</code></a></summary>
 
 | Fecha | Tema | Fuentes |
 |---|---|---|
+| 2026-12 | Bacterias en equipo: ¿pueden limpiar un derrame de petróleo? | [ES](https://antoniopuriel.github.io/cienciaparacompartir/ciencia-tecnologia/bacterias-petroleo/) · [EN](https://antoniopuriel.github.io/cienciaparacompartir/ciencia-tecnologia/bacterias-petroleo/#en) · [FR](https://antoniopuriel.github.io/cienciaparacompartir/ciencia-tecnologia/bacterias-petroleo/#fr) |
 | 2026-10 | IA y centros de datos: ¿cuánta agua beben? | [ES](https://antoniopuriel.github.io/cienciaparacompartir/ciencia-tecnologia/centros-datos-agua/) · [EN](https://antoniopuriel.github.io/cienciaparacompartir/ciencia-tecnologia/centros-datos-agua/#en) · [FR](https://antoniopuriel.github.io/cienciaparacompartir/ciencia-tecnologia/centros-datos-agua/#fr) |
 | 2026-10 | Estrés hídrico: ¿cómo se ahorra agua en el campo y la industria? | [ES](https://antoniopuriel.github.io/cienciaparacompartir/ciencia-tecnologia/ahorro-agua/) · [EN](https://antoniopuriel.github.io/cienciaparacompartir/ciencia-tecnologia/ahorro-agua/#en) · [FR](https://antoniopuriel.github.io/cienciaparacompartir/ciencia-tecnologia/ahorro-agua/#fr) |
 | 2026-10 | ¿Se pueden destruir los PFAS? | [ES](https://antoniopuriel.github.io/cienciaparacompartir/ciencia-tecnologia/pfas-destruccion/) · [EN](https://antoniopuriel.github.io/cienciaparacompartir/ciencia-tecnologia/pfas-destruccion/#en) · [FR](https://antoniopuriel.github.io/cienciaparacompartir/ciencia-tecnologia/pfas-destruccion/#fr) |
