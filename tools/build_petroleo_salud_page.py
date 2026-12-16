@@ -79,8 +79,6 @@ def row(where, what, status, links):
 
 OK = ('ok', t('Vigente', 'In force', 'En vigueur'))
 EU = t('Unión Europea', 'European Union', 'Union européenne')
-# VERIFICAR (Antonio): fechas de 2022/431 (0,5 ppm desde el 5/4/2024 y 0,2 ppm desde el 5/4/2026),
-# enlace de la IARC, límite de benceno y enlace de la NOM-010-STPS-2014.
 reg_rows = [
     row(t('Internacional', 'International', 'International'),
         t('La IARC clasifica el benceno en el grupo 1, «cancerígeno para los humanos»: causa leucemia mieloide aguda.',

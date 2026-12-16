@@ -48,7 +48,6 @@ S.append(section(t('Por qué en equipo', 'Why as a team', 'Pourquoi en équipe')
       'Ji measures degradation in the lab, with water and strains from a single site, and compares three ratios of the same community, not the community against the bacteria already there. A SynCom working in a flask says nothing about how long it lasts in soil with thousands of native species.',
       'Ji mesure la dégradation en laboratoire, avec l’eau et les souches d’un seul site, et compare trois proportions de la même communauté, pas la communauté face aux bactéries déjà présentes. Qu’une SynCom marche dans un flacon ne dit pas combien de temps elle tient dans un sol aux milliers d’espèces locales.')))
 
-# VERIFICAR (Antonio): ¿Poi 2017 tuvo un control sin inocular? Si no, ajustar la nota de esta sección y la story.
 S.append(section(t('Del laboratorio al campo', 'From the lab to the field', 'Du labo au terrain'), '\n'.join([
     ref('Poi G, Aburto-Medina A, Mok PC, Ball AS, Shahsavari E · Ecological Engineering · 2017; 102: 64-71',
         'Large scale bioaugmentation of soil contaminated with petroleum hydrocarbons using a mixed microbial consortium',
@@ -75,7 +74,6 @@ def row(where, what, status, links):
 
 OK = ('ok', t('Vigente', 'In force', 'En vigueur'))
 NO = ('part', t('No aplica a consorcios naturales', 'Doesn’t cover natural consortia', 'Ne couvre pas les consortiums naturels'))
-# VERIFICAR (Antonio): fechas y enlaces de LBOGM, TSCA (40 CFR 725) y la frase sobre NOM-138.
 reg_rows = [
     row(t('Unión Europea', 'European Union', 'Union européenne'),
         t('Directiva 2001/18/CE sobre la liberación intencional de organismos modificados genéticamente: una cepa modificada necesita evaluación de riesgo y autorización antes de salir al ambiente. Las bacterias aisladas de la naturaleza, aunque se mezclen en una SynCom, no entran.',
